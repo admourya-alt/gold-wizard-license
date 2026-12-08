@@ -5,7 +5,7 @@ Account|Status|Expiry|Backtest|Optimization     //Broker-AccounType-InvestorName
 32255897|ACTIVE|2030-12-31|NO|NO                //Vantage-Cent-Amit Singh
 34114572|ACTIVE|2030-12-31|NO|NO                //Vantage-Cent-Dilip Mourya
 29086931|ACTIVE|2030-12-31|NO|NO                //Vantage-Cent-Alok Mourya
-32250010|ACTIVE|2030-12-31|NO|NO                //Vantage-Cent-Garima Mourya
+32250010|ACTIVE|2030-12-31|YES|YES                //Vantage-Cent-Garima Mourya
 27266759|ACTIVE|2030-12-31|NO|NO                //Vantage-Cent-Adarsh Mourya
 32251459|ACTIVE|2030-12-31|NO|NO                //Vantage-Cent-Jyoti Narayan Mourya
 32251458|ACTIVE|2030-12-31|NO|NO                //Vantage-Cent-Narayan Mourya
