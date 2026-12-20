@@ -18,7 +18,10 @@ Account|Status|Expiry|Backtest|Optimization     //Broker-AccounType-InvestorName
 34305298|ACTIVE|2030-12-31|NO|NO                //Vantage-Cent-Ronit Roy
 34302701|ACTIVE|2030-12-31|NO|NO                //Vantage-Cent-Sunil Maurya
 322509722|ACTIVE|2030-12-31|NO|NO               //XM-Dollar-Sunil Maurya
+335628097|ACTIVE|2030-12-31|NO|NO               //XM1-Dollar-Sunil Maurya
+440481952|ACTIVE|2030-12-31|NO|NO               //XM2-Dollar-Sunil Maurya
 37622551|ACTIVE|2030-12-31|NO|NO                //Vantage-Dollar-Monu Maurya
+37627926|ACTIVE|2030-12-31|NO|NO                //Vantage-Dollar-Ashesh Gupta
 34111943|ACTIVE|2030-12-31|NO|NO                //Vantage-Cent-Sandeep Rathod
 34580675|ACTIVE|2030-12-31|NO|NO                //Vantage-Cent-Sushant Juneja
 34580742|ACTIVE|2030-12-31|NO|NO                //Vantage-Cent-Kashinath Mourya
@@ -29,7 +32,7 @@ Account|Status|Expiry|Backtest|Optimization     //Broker-AccounType-InvestorName
 36528197|ACTIVE|2030-12-31|NO|NO                //Vantage-Cent-Prajnya Ardu
 26766820|ACTIVE|2030-12-31|NO|NO                //Vantage-Dollar-Adarsh Mourya
 35894043|ACTIVE|2030-12-31|YES|YES              //Vantage-Dollar-Adarsh Mourya
-322507348|ACTIVE|2030-12-31|YES|YES             //XMULTRA-Dollar-Adarsh Mourya
+322507348|ACTIVE|2030-12-31|YES|YES             //XM-Dollar-Adarsh Mourya
 25671451|ACTIVE|2030-12-31|NO|NO                //Vantage-Dollar-Adarsh Mourya
 26319360|ACTIVE|2030-12-31|NO|NO                //Vantage-Dollar-Adarsh Mourya
 404470411|ACTIVE|2030-12-31|YES|YES             //Exness-Dollar-Adarsh Mourya
